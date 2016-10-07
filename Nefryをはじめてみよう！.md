@@ -10,3 +10,11 @@
 #Nefry関数まとめ
 
 [Nefryの便利な関数をまとめました！](http://qiita.com/wamisnet/private/e44812eb6d6fded7af26)
+
+#Nefryドキュメント
+
+[ドキュメントはこちらにあります。](https://wamisnet.github.io/Nefry_manual.pdf)
+
+#ピンアサイン
+
+![Nefry Pin assignment](https://qiita-image-store.s3.amazonaws.com/0/97208/ba4a18a9-c793-bca0-5d3a-da47eea8ef71.png)

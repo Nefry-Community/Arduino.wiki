@@ -15,6 +15,11 @@
 
 [ドキュメントはこちらにあります。](https://wamisnet.github.io/Nefry_manual.pdf)
 
+#Nefryのケースの組み立て方
+Nefryのケースは現在MDFといった木材のケースをレーザ加工機で加工したものをセットで販売しております。
+
+http://fabble.cc/wamisnet/nefry-case
+
 #ピンアサイン
 
 ![Nefry Pin assignment](https://qiita-image-store.s3.amazonaws.com/0/97208/ba4a18a9-c793-bca0-5d3a-da47eea8ef71.png)
